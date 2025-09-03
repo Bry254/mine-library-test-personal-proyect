@@ -1,0 +1,9 @@
+{
+    "username" : "brayan254",
+    "uuid": "25ec0e63-c291-3da4-8366-b18cfd2c2c36",
+    "game_path": "/run/media/brayan/DiscoLinux/minecraft/profiles/1.20.1/",
+    "java_file": "/home/brayan/apps/jdk-21.0.6+7/bin/java",
+    "lib_path":"/run/media/brayan/DiscoLinux/minecraft/meta/",
+    "ram_min":2,
+    "ram_max":3
+}

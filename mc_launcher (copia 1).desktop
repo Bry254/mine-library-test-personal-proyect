@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=mc launcher terminal
+Comment=minecraft java launcher
+Exec=/run/media/brayan/DiscoLinux/vscode/minecraft-launcher/.venv/bin/python /run/media/brayan/DiscoLinux/vscode/minecraft-launcher/main.py
+Icon=/run/media/brayan/DiscoLinux/vscode/minecraft-launcher/icon.png
+Terminal=true
+Type=Application
+Categories=Utility;Application;
+Path=
+StartupNotify=false
